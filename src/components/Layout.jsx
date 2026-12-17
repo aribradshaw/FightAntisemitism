@@ -4,6 +4,7 @@ import { IoReturnUpBackOutline } from 'react-icons/io5'
 import { FaUserCircle } from 'react-icons/fa'
 import { useTransitionState } from '../context/TransitionContext'
 import { useAuth } from '../context/AuthContext'
+import HashemFaithHome from './HashemFaithHome'
 
 function getInitials(user) {
   const first = (user?.first_name || '').trim()
@@ -102,6 +103,7 @@ export default function Layout() {
 
   return (
     <div className={`layout ${isExplore ? 'layout--explore' : ''}`}>
+      <HashemFaithHome />
       <div className="layout-profile" ref={menuRef}>
         <button
           type="button"

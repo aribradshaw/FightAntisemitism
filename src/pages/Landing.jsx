@@ -1,8 +1,10 @@
 import { Link } from 'react-router-dom'
+import HashemFaithHome from '../components/HashemFaithHome'
 
 export default function Landing() {
   return (
     <div className="landing">
+      <HashemFaithHome solo />
       <div className="landing-content">
         <h1 className="landing-title">
           About Jews &amp;{' '}
