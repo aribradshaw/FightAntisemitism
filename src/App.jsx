@@ -120,7 +120,7 @@ function AppRoutes() {
       )}
       {!isSlideshowRoute && (
         <div className="app-copyright" aria-label="Copyright and disclaimer">
-          © {currentYear} Ari Daniel Bradshaw.
+          © {currentYear} Hashem.Faith.
           <span className="app-copyright-rest"> All rights reserved. This site is for educational purposes.</span>
         </div>
       )}
